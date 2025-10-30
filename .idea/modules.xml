@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="ProjectModuleManager">
+    <modules>
+      <module fileurl="file://$PROJECT_DIR$/Tugas1_modul2/Tugas1_modul2.iml" filepath="$PROJECT_DIR$/Tugas1_modul2/Tugas1_modul2.iml" />
+      <module fileurl="file://$PROJECT_DIR$/.idea/modul 2.iml" filepath="$PROJECT_DIR$/.idea/modul 2.iml" />
+      <module fileurl="file://$PROJECT_DIR$/tugas1_modul2_refactor/tugas1_modul2_refactor.iml" filepath="$PROJECT_DIR$/tugas1_modul2_refactor/tugas1_modul2_refactor.iml" />
+      <module fileurl="file://$PROJECT_DIR$/tugas2_modul2/tugas2_modul2.iml" filepath="$PROJECT_DIR$/tugas2_modul2/tugas2_modul2.iml" />
+      <module fileurl="file://$PROJECT_DIR$/tugas2_modul2_refactor/tugas2_modul2_refactor.iml" filepath="$PROJECT_DIR$/tugas2_modul2_refactor/tugas2_modul2_refactor.iml" />
+      <module fileurl="file://$PROJECT_DIR$/tugas3_modul2/tugas3_modul2.iml" filepath="$PROJECT_DIR$/tugas3_modul2/tugas3_modul2.iml" />
+      <module fileurl="file://$PROJECT_DIR$/tugas3_modul2_refactor/tugas3_modul2_refactor.iml" filepath="$PROJECT_DIR$/tugas3_modul2_refactor/tugas3_modul2_refactor.iml" />
+    </modules>
+  </component>
+</project>
